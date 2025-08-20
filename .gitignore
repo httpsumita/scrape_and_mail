@@ -1,0 +1,98 @@
+# ----------------------------
+# OS / Editor
+# ----------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ----------------------------
+# Python
+# ----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_convert
+
+# ----------------------------
+# Node.js
+# ----------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ----------------------------
+# Environment / Secrets
+# ----------------------------
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+
+# ----------------------------
+# Logs
+# ----------------------------
+*.log
+logs/
+*.out
+*.err
+
+# ----------------------------
+# Docker
+# ----------------------------
+*.pid
+*.seed
+*.pid.lock
+docker-compose.override.yml
+
+# ----------------------------
+# Frontend Build
+# ----------------------------
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# ----------------------------
+# Misc
+# ----------------------------
+*.bak
+*.tmp
+*.temp
+*.orig
+
+# ----------------------------
+# AI / ML specific
+# ----------------------------
+/wandb/
+mlruns/
+*.ckpt
+*.h5
+*.pt
+*.onnx
+*.tflite
+*.pb
+*.bin
+*.model
+*.weights
+.cache/
+__results__/
