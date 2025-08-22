@@ -25,5 +25,6 @@ def scrape_businesses(industry, location):
                        (r["name"], r["industry"], r["location"], r["email"]))
     conn.commit()
     conn.close()
+    print(f"Found {len(results)} businesses.")
 
     return results
